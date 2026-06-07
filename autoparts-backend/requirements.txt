@@ -1,0 +1,7 @@
+
+ultralytics
+google-generativeai
+opencv-python-headless
+python-dotenv
+numpy
+Pillow
